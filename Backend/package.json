@@ -1,0 +1,20 @@
+{
+  "name": "backendstock",
+  "version": "1.0.0",
+  "description": "Sistema de control de stock",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "nodemon ./index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Leonardo Andres De Los Santos",
+  "license": "ISC",
+  "devDependencies": {
+    "nodemon": "3.1.10"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "5.1.0"
+  }
+}
